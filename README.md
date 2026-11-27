@@ -31,6 +31,7 @@ Learning new stacks:
 - [Learning WebSockets by building a tiny BLIK-style payment flow](https://github.com/t-i-m-i/live-pay/)
 - [Tiny AI agent written from scratch in TypeScript](https://github.com/t-i-m-i/tiny-agent)
 - [AWS with Floci](https://github.com/t-i-m-i/local-cloud/)
+- [Small library API built to learn GraphQL](https://github.com/t-i-m-i/book-graph)
 - [Local Jenkins server](https://github.com/t-i-m-i/ci-pipeline)
 
 ***
