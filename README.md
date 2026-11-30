@@ -33,6 +33,7 @@ Learning new stacks:
 - [AWS with Floci](https://github.com/t-i-m-i/local-cloud/)
 - [Books API for GraphQL practice](https://github.com/t-i-m-i/book-graph)
 - [Local Jenkins server](https://github.com/t-i-m-i/ci-pipeline)
+- [Next.js fullstack app for managing tasks](https://github.com/t-i-m-i/hitlist)
 
 ***
 
