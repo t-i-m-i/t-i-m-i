@@ -38,7 +38,7 @@ Learning new stacks:
 
 ***
 
-**Reference implementations for various tech stacks** (older stuff)
+Older stuff:
 - [react-zustand](https://github.com/t-i-m-i/react-zustand) - Manage state in **React** with Zustand
 - [next-js-get-and-update-data-quick-overview](https://github.com/t-i-m-i/next-js-get-and-update-data-quick-overview) - Get and update data with **Next.js** server actions
 - [react-native-expo](https://github.com/t-i-m-i/react-native-expo) - **React Native** with Expo and Supabase
