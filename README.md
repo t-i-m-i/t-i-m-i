@@ -24,17 +24,19 @@ Same product, different stack: Fastify REST API backend + React TanStack Start w
 A collection of patterns and techniques I've used in commercial projects:
 - [Collection of patterns and techniques](https://github.com/t-i-m-i/patterns-and-techniques)
 
+LLM-engineering:
+- [Tiny AI agent written from scratch in TypeScript](https://github.com/t-i-m-i/tiny-agent)
+- [Vector search with LLM triage and eval - RAG](https://github.com/t-i-m-i/issue-triage)
+
 Learning new stacks:
 - [Personal tracker for job applications in ASP.NET Core](https://github.com/t-i-m-i/job-pipeline)
 - [ETL demo for banking transactions in Python](https://github.com/t-i-m-i/ledger-pipeline)
 - [Learning Express for Fastify developers](https://github.com/t-i-m-i/express-app/)
 - [Learning WebSockets by building a tiny BLIK-style payment flow](https://github.com/t-i-m-i/live-pay/)
-- [Tiny AI agent written from scratch in TypeScript](https://github.com/t-i-m-i/tiny-agent)
 - [AWS with Floci](https://github.com/t-i-m-i/local-cloud/)
 - [Books API for GraphQL practice](https://github.com/t-i-m-i/book-graph)
 - [Local Jenkins server](https://github.com/t-i-m-i/ci-pipeline)
 - [Next.js fullstack app for managing tasks](https://github.com/t-i-m-i/hitlist)
-- [Embeddings, pgvector search and LLM triage (RAG)](https://github.com/t-i-m-i/issue-triage)
 
 ***
 
