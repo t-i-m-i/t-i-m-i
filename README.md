@@ -26,7 +26,7 @@ A collection of patterns and techniques I've used in commercial projects:
 
 LLM-engineering:
 - [Tiny AI agent written from scratch in TypeScript](https://github.com/t-i-m-i/tiny-agent)
-- [Vector search with LLM triage and eval - RAG](https://github.com/t-i-m-i/issue-triage)
+- [Vector search with LLM triage - RAG, and LLM evals](https://github.com/t-i-m-i/issue-triage)
 
 Learning new stacks:
 - [Personal tracker for job applications in ASP.NET Core](https://github.com/t-i-m-i/job-pipeline)
