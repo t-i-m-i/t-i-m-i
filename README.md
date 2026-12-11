@@ -1,5 +1,5 @@
 > [!TIP]
-> **Open to full-time opportunities as a Fullstack Node.js React Developer or React Native Developer, with a focus on TypeScript, Node.js, PostgreSQL, React Native, and React.**
+> **Open to full-time opportunities as a Fullstack Node.js React Developer or React Native Developer**
 >
 > 
 
