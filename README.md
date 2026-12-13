@@ -37,6 +37,7 @@ Learning new stacks:
 - [Books API for GraphQL practice](https://github.com/t-i-m-i/book-graph)
 - [Local Jenkins server](https://github.com/t-i-m-i/ci-pipeline)
 - [Next.js fullstack app for managing tasks](https://github.com/t-i-m-i/hitlist)
+- [Event-driven integration: two-way sync of two apps over Kafka](https://github.com/t-i-m-i/stock-sync)
 
 ***
 
