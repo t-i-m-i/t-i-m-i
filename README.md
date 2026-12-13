@@ -26,15 +26,15 @@ LLM-engineering:
 - [Vector search with LLM triage - RAG, and LLM evals](https://github.com/t-i-m-i/issue-triage)
 
 Learning new stacks:
-- [Personal tracker for job applications in ASP.NET Core](https://github.com/t-i-m-i/job-pipeline)
-- [ETL demo for banking transactions in Python](https://github.com/t-i-m-i/ledger-pipeline)
-- [Learning Express for Fastify developers](https://github.com/t-i-m-i/express-app/)
-- [Learning WebSockets by building a tiny BLIK-style payment flow](https://github.com/t-i-m-i/live-pay/)
-- [AWS with Floci](https://github.com/t-i-m-i/local-cloud/)
-- [Books API for GraphQL practice](https://github.com/t-i-m-i/book-graph)
-- [Local Jenkins server](https://github.com/t-i-m-i/ci-pipeline)
-- [Next.js fullstack app for managing tasks](https://github.com/t-i-m-i/hitlist)
-- [Event-driven integration: two-way sync of two apps over Kafka](https://github.com/t-i-m-i/stock-sync)
+- [ETL pipeline](https://github.com/t-i-m-i/ledger-pipeline) - banking transactions in Python
+- [BLIK-style payments](https://github.com/t-i-m-i/live-pay/) - WebSockets practice
+- [Job tracker](https://github.com/t-i-m-i/job-pipeline) - ASP.NET Core
+- [Express for Fastify developers](https://github.com/t-i-m-i/express-app/)
+- [AWS locally](https://github.com/t-i-m-i/local-cloud/) - with Floci
+- [GraphQL books API](https://github.com/t-i-m-i/book-graph)
+- [Task manager](https://github.com/t-i-m-i/hitlist) - Next.js fullstack app
+- [Local Jenkins](https://github.com/t-i-m-i/ci-pipeline)
+- [Kafka sync](https://github.com/t-i-m-i/stock-sync) - two-way sync of two apps over event-driven integration
 
 ***
 
